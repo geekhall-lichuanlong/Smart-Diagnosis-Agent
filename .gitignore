@@ -1,0 +1,15 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment & local artifacts
+.env
+artifacts/
+outputs/
+checkpoints/
+*.ckpt
+*.safetensors
+
+# Local reference image
+Figure1.png
